@@ -1,0 +1,70 @@
+    .container {
+        text-align: center;
+    }
+
+    .b {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+
+    #box1,
+    #box2,
+    #box3,
+    #box4 {
+        width: 100px;
+        height: 100px;
+        text-align: center;
+        line-height: 100px;
+        color: white;
+        font-weight: bold;
+        border-radius: 40%;
+        transition: background-color 0.5s ease;
+    }
+
+    #box1 {
+        background-color: red;
+    }
+
+    #box2 {
+        background-color: orange;
+    }
+
+    #box3 {
+        background-color: pink;
+    }
+
+    #box4 {
+        background-color: blue;
+    }
+
+    #btn {
+        cursor: pointer;
+        width: fit-content;
+        padding: 8px 20px;
+        background-color: black;
+        color: white;
+        border-radius: 10px;
+        height: 30px;
+        margin: 10px 10px 20px 20px;
+    }
+
+    @media (max-width: 600px) {
+        .b {
+            display: grid;
+            flex-direction: column;
+            align-items: center;
+            grid-template-columns: repeat(2, 150px);
+            gap: 20px;
+            justify-content: center;
+        }
+        #btn {
+            margin: 20px 40px 20px 20px;
+        }
+        .container
+        {
+            margin-top: 200px;
+            margin-left: 45px;
+        }
+    }
